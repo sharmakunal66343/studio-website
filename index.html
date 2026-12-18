@@ -1,118 +1,435 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Independent developer studio building Discord bots, Minecraft plugins, mods and custom software." />
-  <title>YOUR STUDIO — Custom Bots, Mods & Software</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d0b">
+
+  <title>TECH STUDIO — Digital Engineering</title>
+  <meta name="description" content="Tech Studio builds Discord bots, Minecraft mods, applications and digital experiences.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="YOUR STUDIO home">
-        <span class="brand-mark">Y<span>.</span></span>
-        <span class="brand-name">YOUR STUDIO</span>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
-      </nav>
-    </header>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <main>
-      <section class="hero section" id="home">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT DEVELOPMENT STUDIO</p>
-          <h1>Building useful things<br><span class="muted">for digital worlds.</span></h1>
-          <p class="hero-text">Custom Discord bots, Minecraft plugins, mods and software — built with care, clear communication and a focus on how people actually use them.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#work">Explore my work <span>↘</span></a>
-            <a class="text-link" href="#contact">Have a project in mind? <span>↗</span></a>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="noise"></div>
+  <div class="page-grid"></div>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <a href="#home" class="brand">
+      <span class="brand-icon">T.</span>
+      TECH<span>STUDIO</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section-wrap" id="home">
+
+      <div class="hero-left reveal">
+
+        <div class="status">
+          <span class="status-dot"></span>
+          INDEPENDENT DEVELOPER STUDIO
+        </div>
+
+        <p class="eyebrow">DESIGNING. BUILDING. INNOVATING.</p>
+
+        <h1>
+          We build<br>
+          digital <span>things.</span>
+        </h1>
+
+        <p class="hero-description">
+          Turning ideas into powerful digital experiences.
+          From Discord bots to Minecraft mods and custom
+          applications, we build technology that does more.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">
+            Explore Projects <span>↗</span>
+          </a>
+
+          <a href="#contact" class="btn-secondary">
+            Get in Touch
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>BASED IN INDIA</span>
+          <span>AVAILABLE FOR PROJECTS</span>
+        </div>
+
+      </div>
+
+      <!-- ANIMATED TECH VISUAL -->
+      <div class="hero-visual reveal">
+
+        <div class="visual-top">
+          <span>TS / SYSTEM 001</span>
+          <span>ONLINE</span>
+        </div>
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="core">
+          <span>T.</span>
+        </div>
+
+        <div class="floating-tag tag-one">
+          <span class="mini-dot"></span>
+          DISCORD SYSTEMS
+        </div>
+
+        <div class="floating-tag tag-two">
+          MINECRAFT MODS
+        </div>
+
+        <div class="floating-tag tag-three">
+          APPLICATIONS
+        </div>
+
+        <div class="visual-bottom">
+          <span>CREATIVE TECHNOLOGY</span>
+          <span>01 / 04</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TECH STRIP -->
+    <section class="tech-strip">
+      <div class="tech-track">
+        <span>DISCORD DEVELOPMENT</span>
+        <i>✳</i>
+        <span>MINECRAFT MODDING</span>
+        <i>✳</i>
+        <span>WEB DEVELOPMENT</span>
+        <i>✳</i>
+        <span>APPLICATIONS</span>
+        <i>✳</i>
+        <span>DISCORD DEVELOPMENT</span>
+        <i>✳</i>
+        <span>MINECRAFT MODDING</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section-wrap" id="projects">
+
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">01 / SELECTED WORK</p>
+          <h2>Things we've<br><span>built.</span></h2>
+        </div>
+
+        <p class="section-note">
+          A collection of experiments, tools
+          and digital projects.
+        </p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card reveal">
+          <div class="project-image discord-art">
+            <span class="project-number">01</span>
+            <div class="discord-symbol">D</div>
+            <span class="image-caption">AUTOMATION / COMMUNITY</span>
+          </div>
+
+          <div class="project-details">
+            <div>
+              <p class="project-type">DISCORD DEVELOPMENT</p>
+              <h3>Discord Bot Systems</h3>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <p class="project-description">
+            Custom automation, anti-raid protection,
+            staff applications and community management.
+          </p>
+
+          <div class="tags">
+            <span>JavaScript</span>
+            <span>Discord.js</span>
+            <span>Automation</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image minecraft-art">
+            <span class="project-number">02</span>
+            <div class="minecraft-symbol">M</div>
+            <span class="image-caption">GAMEPLAY / RPG</span>
+          </div>
+
+          <div class="project-details">
+            <div>
+              <p class="project-type">GAME DEVELOPMENT</p>
+              <h3>Minecraft RPG Mod</h3>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <p class="project-description">
+            An adventure-focused gameplay experience
+            with custom mechanics and RPG features.
+          </p>
+
+          <div class="tags">
+            <span>Java</span>
+            <span>Fabric</span>
+            <span>Minecraft</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image app-art">
+            <span class="project-number">03</span>
+            <div class="app-symbol">[ ]</div>
+            <span class="image-caption">PRODUCTIVITY / SOFTWARE</span>
+          </div>
+
+          <div class="project-details">
+            <div>
+              <p class="project-type">APPLICATION DEVELOPMENT</p>
+              <h3>Desktop Applications</h3>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <p class="project-description">
+            Lightweight desktop software designed
+            to solve everyday digital problems.
+          </p>
+
+          <div class="tags">
+            <span>JavaScript</span>
+            <span>Desktop</span>
+            <span>UI Design</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image web-art">
+            <span class="project-number">04</span>
+            <div class="web-symbol">&lt;/&gt;</div>
+            <span class="image-caption">WEB / INTERFACE</span>
+          </div>
+
+          <div class="project-details">
+            <div>
+              <p class="project-type">WEB DEVELOPMENT</p>
+              <h3>Digital Experiences</h3>
+            </div>
+            <span class="project-arrow">↗</span>
+          </div>
+
+          <p class="project-description">
+            Responsive websites with modern interfaces,
+            thoughtful layouts and smooth interactions.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section-wrap" id="about">
+
+      <div class="about-label reveal">
+        <p class="eyebrow">02 / WHO WE ARE</p>
+        <div class="about-mark">T.</div>
+      </div>
+
+      <div class="about-content reveal">
+        <h2>
+          Not just code.<br>
+          <span>Ideas into reality.</span>
+        </h2>
+
+        <p>
+          Tech Studio is an independent development
+          initiative focused on creating useful,
+          creative and practical digital products.
+        </p>
+
+        <p>
+          We explore software development, automation,
+          game modification and web technologies.
+          Every project is an opportunity to learn,
+          experiment and build something better.
+        </p>
+
+        <div class="about-stats">
+          <div>
+            <strong>04</strong>
+            <span>CORE DOMAINS</span>
+          </div>
+
+          <div>
+            <strong>∞</strong>
+            <span>IDEAS TO EXPLORE</span>
+          </div>
+
+          <div>
+            <strong>01</strong>
+            <span>MISSION</span>
           </div>
         </div>
-        <div class="hero-art" aria-label="Abstract software development illustration">
-          <div class="art-orbit orbit-one"></div>
-          <div class="art-orbit orbit-two"></div>
-          <div class="art-core"><span>&lt;/&gt;</span></div>
-          <div class="art-tag tag-top">BUILD · TEST · IMPROVE</div>
-          <div class="art-tag tag-bottom">DIGITAL CRAFT</div>
-          <div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
-        </div>
-        <div class="hero-foot"><span>BASED ONLINE · AVAILABLE FOR SELECT PROJECTS</span><span>SCROLL TO EXPLORE ↓</span></div>
-      </section>
+      </div>
 
-      <section class="section work-section" id="work">
-        <div class="section-heading">
-          <div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects in progress<span class="period">.</span></h2></div>
-          <p class="section-intro">A growing collection of tools and experiences. More projects will be added as they are completed.</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card project-featured">
-            <div class="project-visual discord-visual">
-              <div class="mock-window">
-                <div class="mock-top"><i></i><i></i><i></i><span>SERVER CONTROL</span></div>
-                <div class="mock-content"><div class="mock-sidebar"><b></b><b></b><b></b><b></b></div><div class="mock-lines"><b></b><b></b><b></b><b></b><b></b></div><div class="mock-chip">BOT ONLINE</div></div>
-              </div>
-            </div>
-            <div class="project-info"><div><p class="project-type">DISCORD · AUTOMATION</p><h3>Discord Management Bot</h3><p class="project-desc">Moderation, anti-raid tools, staff applications and server automation in one configurable bot.</p></div><span class="project-number">01</span></div>
-            <div class="project-status"><span class="status-dot"></span> IN DEVELOPMENT</div>
-          </article>
-          <article class="project-card">
-            <div class="project-visual minecraft-visual"><div class="pixel-scene"><div class="sun"></div><div class="block block-a"></div><div class="block block-b"></div><div class="block block-c"></div><div class="block block-d"></div><div class="pixel-label">ADVENTURECORE</div></div></div>
-            <div class="project-info"><div><p class="project-type">MINECRAFT · PLUGIN</p><h3>AdventureCore RPG</h3><p class="project-desc">A server-side RPG experience with quests, progression and custom abilities.</p></div><span class="project-number">02</span></div>
-            <div class="project-status"><span class="status-dot status-muted"></span> PLANNED</div>
-          </article>
-          <article class="project-card">
-            <div class="project-visual integration-visual"><div class="integration-node node-a">DISCORD</div><div class="integration-line"></div><div class="integration-node node-b">MINECRAFT</div><div class="integration-caption">CONNECTED SYSTEMS</div></div>
-            <div class="project-info"><div><p class="project-type">INTEGRATION · API</p><h3>Server Bridge</h3><p class="project-desc">A planned connection between a Minecraft server and a Discord community.</p></div><span class="project-number">03</span></div>
-            <div class="project-status"><span class="status-dot status-muted"></span> CONCEPT</div>
-          </article>
-        </div>
-        <p class="small-note">Project descriptions are current plans and capabilities. Replace these cards with real demos, screenshots and repository links as each project is finished.</p>
-      </section>
+    </section>
 
-      <section class="section services-section" id="services">
-        <div class="section-heading">
-          <div><p class="eyebrow">02 / WHAT I DO</p><h2>Small details.<br>Solid systems<span class="period">.</span></h2></div>
-          <p class="section-intro">From a focused feature to a complete custom build, the goal is software that solves a real problem.</p>
-        </div>
-        <div class="service-list">
-          <article class="service-row"><span class="service-index">01</span><div><h3>Discord bot development</h3><p>Moderation, tickets, applications, role automation, community utilities and custom workflows.</p></div><span class="service-arrow">↗</span></article>
-          <article class="service-row"><span class="service-index">02</span><div><h3>Minecraft plugins</h3><p>Custom gameplay systems, RPG mechanics, quests, server tools and integrations.</p></div><span class="service-arrow">↗</span></article>
-          <article class="service-row"><span class="service-index">03</span><div><h3>Minecraft mods</h3><p>New items, mechanics, mobs and adventure features for custom gameplay experiences.</p></div><span class="service-arrow">↗</span></article>
-          <article class="service-row"><span class="service-index">04</span><div><h3>Custom software</h3><p>Lightweight desktop tools and automation built around a specific need.</p></div><span class="service-arrow">↗</span></article>
-        </div>
-      </section>
+    <!-- SERVICES -->
+    <section class="services section-wrap" id="services">
 
-      <section class="section about-section" id="about">
-        <div class="about-label"><p class="eyebrow">03 / THE STUDIO</p><div class="about-symbol">Y<span>.</span></div></div>
-        <div class="about-copy"><h2>Curious by nature.<br><span class="muted">Builder by choice.</span></h2><p>YOUR STUDIO is an independent, developer-led project focused on building practical tools and memorable gameplay experiences. I enjoy taking an idea, breaking it into manageable pieces and turning it into something people can use.</p><p>This is a growing portfolio. I value honest timelines, readable code and learning through real projects.</p><div class="skill-tags"><span>JavaScript</span><span>Java</span><span>Discord APIs</span><span>PaperMC</span><span>Minecraft</span><span>HTML / CSS</span></div></div>
-      </section>
-
-      <section class="contact-section section" id="contact">
-        <p class="eyebrow">04 / GET IN TOUCH</p>
-        <h2>Have an idea?<br><span class="muted">Let's make it real.</span></h2>
-        <p class="contact-copy">Tell me what you're trying to build. Share the goal, the features you need and any deadline you have in mind.</p>
-        <div class="contact-links">
-          <a href="mailto:YOUR_EMAIL@example.com" class="contact-link"><span><small>EMAIL</small><strong>YOUR_EMAIL@example.com</strong></span><b>↗</b></a>
-          <a href="https://discord.com/users/YOUR_DISCORD_ID" target="_blank" rel="noopener noreferrer" class="contact-link"><span><small>DISCORD</small><strong>YOUR_DISCORD_USERNAME</strong></span><b>↗</b></a>
-          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" class="contact-link"><span><small>GITHUB</small><strong>github.com/YOUR_GITHUB_USERNAME</strong></span><b>↗</b></a>
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">03 / WHAT WE DO</p>
+          <h2>Our areas of<br><span>development.</span></h2>
         </div>
-        <p class="contact-foot">Usually best to start with a short message and a clear project brief.</p>
-      </section>
-    </main>
+      </div>
 
-    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">Y<span>.</span></span><span class="brand-name">YOUR STUDIO</span></a><span>© <span id="year"></span> YOUR STUDIO. BUILT WITH INTENTION.</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
-  </div>
+      <div class="service-list">
+
+        <div class="service-row reveal">
+          <span>01</span>
+          <div>
+            <h3>Discord Bot Development</h3>
+            <p>Automation, moderation, custom systems and integrations.</p>
+          </div>
+          <span class="service-icon">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+          <span>02</span>
+          <div>
+            <h3>Minecraft Mod Development</h3>
+            <p>Custom gameplay, adventure mechanics and RPG experiences.</p>
+          </div>
+          <span class="service-icon">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+          <span>03</span>
+          <div>
+            <h3>Desktop Applications</h3>
+            <p>Useful software, productivity tools and custom solutions.</p>
+          </div>
+          <span class="service-icon">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+          <span>04</span>
+          <div>
+            <h3>Website Development</h3>
+            <p>Modern responsive websites and professional interfaces.</p>
+          </div>
+          <span class="service-icon">↗</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-wrap" id="contact">
+
+      <div class="contact-inner reveal">
+
+        <p class="eyebrow">04 / START A PROJECT</p>
+
+        <h2>
+          Have an idea?<br>
+          Let's <span>build it.</span>
+        </h2>
+
+        <p class="contact-description">
+          Have a project in mind, need a custom bot
+          or want to collaborate? Get in touch.
+        </p>
+
+        <a href="mailto:sharmakunal66343@gmail.com"
+           class="contact-email">
+          sharmakunal66343@gmail.com ↗
+        </a>
+
+        <div class="contact-options">
+
+          <a href="mailto:sharmakunal66343@gmail.com">
+            <span>EMAIL</span>
+            <strong>Send an email ↗</strong>
+          </a>
+
+          <button type="button" id="discordCopy"
+                  data-copy="_.cristiano_ronaldo">
+            <span>DISCORD</span>
+            <strong>_.cristiano_ronaldo <b>↗</b></strong>
+          </button>
+
+        </div>
+
+        <p class="copy-status" id="copyStatus" aria-live="polite"></p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer section-wrap">
+
+    <a href="#home" class="brand">
+      <span class="brand-icon">T.</span>
+      TECH<span>STUDIO</span>
+    </a>
+
+    <p>INDEPENDENTLY BUILT. CONSTANTLY EVOLVING.</p>
+
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+    <span class="copyright">
+      © <span id="year"></span> TECH STUDIO. ALL RIGHTS RESERVED.
+    </span>
+
+  </footer>
+
   <script src="script.js"></script>
 </body>
-                                                                      </html>
+</html>
